@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+
+# Claude Code 関連（ローカル専用）
+CLAUDE.md
+.claude/
+
+# Playwright CLI の一時ファイル
+.playwright-cli/
